@@ -1,0 +1,43 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #eef2f5; padding: 20px; }
+header { text-align: center; margin-bottom: 30px; color: #34495e; }
+#score-board { font-size: 1.5rem; font-weight: bold; background: white; display: inline-block; padding: 10px 20px; border-radius: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+
+#app-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.question-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-top: 5px solid #bdc3c7; /* Default grey */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.question-box:hover { transform: translateY(-3px); }
+
+h3 { margin-top: 0; color: #2c3e50; font-size: 1.1rem; }
+p { font-size: 0.9rem; color: #7f8c8d; }
+
+.output {
+    margin-top: 15px;
+    padding: 10px;
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    min-height: 25px;
+    border-radius: 5px;
+}
+
+/* Helper Classes */
+.target-box { width: 80px; height: 80px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; background: #ddd; }
+.active { background-color: #3498db !important; color: white; }
+.dirty { border: 2px solid red; background: #fadbd8; }
+
+/* Status Classes */
+.pass { border-top-color: #27ae60 !important; } /* Green Top Border */
+.fail { border-top-color: #c0392b !important; } /* Red Top Border */
+
+code { background: #e8f6f3; color: #16a085; padding: 2px 5px; border-radius: 4px; font-family: monospace; }

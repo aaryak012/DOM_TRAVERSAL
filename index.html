@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Assignment 5: Logic & DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>JS Assignment 5</h1>
+        <div id="score-board">Status: <span id="pass-count">0</span> / 25</div>
+    </header>
+
+    <main id="app-container">
+        
+        <!-- 1. Background Color -->
+        <div class="question-box" id="q1">
+            <h3>1. Background Color</h3>
+            <p>Write <code>changeBg()</code> to set the background of the box below to "aliceblue".</p>
+            <div class="output target-box" id="bg-box">Color Me</div>
+        </div>
+
+        <!-- 2. Sum Arrow Function -->
+        <div class="question-box" id="q2">
+            <h3>2. Sum Arrow Function</h3>
+            <p>Create an arrow function <code>sum</code> that takes two numbers (10, 20) and returns the total.</p>
+            <div class="output" id="q2-out">Result: </div>
+        </div>
+
+        <!-- 3. Button Text -->
+        <div class="question-box" id="q3">
+            <h3>3. Update Button Text</h3>
+            <p>Write <code>updateBtn()</code> to change the text of the button below to "Loaded".</p>
+            <button class="output" id="btn-text">Loading...</button>
+        </div>
+
+        <!-- 4. Object Property Access -->
+        <div class="question-box" id="q4">
+            <h3>4. Object Property</h3>
+            <p>Create an object <code>user</code> with <code>id: 55</code>. Return the id.</p>
+            <div class="output" id="q4-out"></div>
+        </div>
+
+        <!-- 5. Remove Element -->
+        <div class="question-box" id="q5">
+            <h3>5. Remove Element</h3>
+            <p>Write <code>trashElement()</code> to completely remove the span #trash-me from the DOM.</p>
+            <div class="output" id="trash-bin">Keep <span id="trash-me">Delete Me</span> Safe</div>
+        </div>
+
+        <!-- 6. Create Paragraph -->
+        <div class="question-box" id="q6">
+            <h3>6. Create Paragraph</h3>
+            <p>Write <code>addText()</code> to append a <code>&lt;p&gt;</code> with text "Hello World" to the box.</p>
+            <div class="output" id="text-container"></div>
+        </div>
+
+        <!-- 7. Font Family -->
+        <div class="question-box" id="q7">
+            <h3>7. Change Font</h3>
+            <p>Write <code>setCourier()</code> to change the font-family of the text below to "Courier New".</p>
+            <div class="output" id="font-box">Monospace me</div>
+        </div>
+
+        <!-- 8. Template Literal Time -->
+        <div class="question-box" id="q8">
+            <h3>8. Greeting Arrow</h3>
+            <p>Create arrow function <code>greet</code> taking a time (e.g., "Morning") returning "Good [time]".</p>
+            <div class="output" id="q8-out"></div>
+        </div>
+
+        <!-- 9. Add Class -->
+        <div class="question-box" id="q9">
+            <h3>9. Add Active Class</h3>
+            <p>Write <code>makeActive()</code> to add the class "active" to the div below.</p>
+            <div class="output target-box" id="active-box">Inactive</div>
+        </div>
+
+        <!-- 10. Object Increment -->
+        <div class="question-box" id="q10">
+            <h3>10. Object Method</h3>
+            <p>Create object <code>counter</code> with property <code>val: 1</code> and method <code>inc()</code> that increases val by 1.</p>
+            <div class="output" id="q10-out"></div>
+        </div>
+
+        <!-- 11. Get Text Content -->
+        <div class="question-box" id="q11">
+            <h3>11. Read Text</h3>
+            <p>Write <code>readTitle()</code> to return the text content of the H3 tag in this box.</p>
+            <div class="output" id="q11-out"></div>
+        </div>
+
+        <!-- 12. Add List Item -->
+        <div class="question-box" id="q12">
+            <h3>12. Append List Item</h3>
+            <p>Write <code>addLi()</code> to append an <code>&lt;li&gt;</code> with text "Done" to the list.</p>
+            <div class="output">
+                <ul id="todo-list"><li>Start</li></ul>
+            </div>
+        </div>
+
+        <!-- 13. Data Attribute -->
+        <div class="question-box" id="q13">
+            <h3>13. Set Attribute</h3>
+            <p>Write <code>setAttr()</code> to add <code>data-status="saved"</code> to the box below.</p>
+            <div class="output" id="data-box">Inspect Me</div>
+        </div>
+
+        <!-- 14. Uppercase String -->
+        <div class="question-box" id="q14">
+            <h3>14. Uppercase Arrow</h3>
+            <p>Create arrow function <code>toUpper</code> that returns the uppercase version of a string.</p>
+            <div class="output" id="q14-out"></div>
+        </div>
+
+        <!-- 15. Array Length in Object -->
+        <div class="question-box" id="q15">
+            <h3>15. Object Array Length</h3>
+            <p>Create object <code>library</code> with array <code>books: ["A", "B"]</code>. Return the array length.</p>
+            <div class="output" id="q15-out"></div>
+        </div>
+
+        <!-- 16. Visibility Hidden -->
+        <div class="question-box" id="q16">
+            <h3>16. Hide Visibility</h3>
+            <p>Write <code>hideVis()</code> to set the <code>visibility</code> (not display) of the box to "hidden".</p>
+            <div class="output target-box" id="invisible-box">Now you see me</div>
+        </div>
+
+        <!-- 17. Border Radius -->
+        <div class="question-box" id="q17">
+            <h3>17. Make Circle</h3>
+            <p>Write <code>makeCircle()</code> to change <code>border-radius</code> of the box to "50%".</p>
+            <div class="output target-box" id="circle-box">Square</div>
+        </div>
+
+        <!-- 18. Is Even Arrow -->
+        <div class="question-box" id="q18">
+            <h3>18. Even Number Check</h3>
+            <p>Create arrow function <code>isEven</code> returning true if a number is even (try 4).</p>
+            <div class="output" id="q18-out"></div>
+        </div>
+
+        <!-- 19. Prepend Text -->
+        <div class="question-box" id="q19">
+            <h3>19. Prepend Text</h3>
+            <p>Write <code>addPrefix()</code> to add "Note: " to the <strong>beginning</strong> of the text below.</p>
+            <div class="output" id="prefix-text">Read this carefully.</div>
+        </div>
+
+        <!-- 20. Update Object Property -->
+        <div class="question-box" id="q20">
+            <h3>20. Update Property</h3>
+            <p>Create object <code>profile</code> with <code>role: "guest"</code>. Change it to "admin" and return role.</p>
+            <div class="output" id="q20-out"></div>
+        </div>
+
+        <!-- 21. Remove Class -->
+        <div class="question-box" id="q21">
+            <h3>21. Remove Class</h3>
+            <p>Write <code>cleanClass()</code> to remove the class "dirty" from the box below.</p>
+            <div class="output dirty" id="clean-box">Wash Me</div>
+        </div>
+
+        <!-- 22. Absolute Value -->
+        <div class="question-box" id="q22">
+            <h3>22. Math Abs Arrow</h3>
+            <p>Create arrow function <code>getAbs</code> returning absolute value of -50.</p>
+            <div class="output" id="q22-out"></div>
+        </div>
+
+        <!-- 23. First Child Color -->
+        <div class="question-box" id="q23">
+            <h3>23. Color First Child</h3>
+            <p>Write <code>colorFirst()</code> to make the first <code>span</code> inside the box "red".</p>
+            <div class="output" id="span-parent">
+                <span>First</span> | <span>Second</span>
+            </div>
+        </div>
+
+        <!-- 24. Title Tooltip -->
+        <div class="question-box" id="q24">
+            <h3>24. Add Tooltip</h3>
+            <p>Write <code>addTooltip()</code> to set the <code>title</code> attribute of the box to "Hovered!".</p>
+            <div class="output target-box" id="tooltip-box">Hover Me</div>
+        </div>
+
+        <!-- 25. Object Keys -->
+        <div class="question-box" id="q25">
+            <h3>25. Get Object Keys</h3>
+            <p>Create object <code>data</code> with <code>x:1, y:2</code>. Return <code>Object.keys(data)</code>.</p>
+            <div class="output" id="q25-out"></div>
+        </div>
+
+    </main>
+
+    <script src="solution.js"></script>
+    <script src="tester.js"></script>
+</body>
+</html>
